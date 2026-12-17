@@ -6,10 +6,9 @@ Fullstack Developer with focus on the customer
 
 As a Fullstack Developer, my focus is on the customer. I have a passion for creating diverse Projects using various technologies and frameworks. I am constantly seeking new challenges and opportunities to grow.
 
-* 🌍  I'm based in Stuttgart
+* 🌍  I'm based in Germany
 * 🖥️  See my portfolio at [Portfolio-Homepage](http://portfolio.marc-novak.de)
-* ✉️  You can contact me at [novak.marc@outlook.com](mailto:novak.marc@outlook.com)
-* 🧠  I'm learning Kubernetes and .NET
+* 🧠  I'm currently working on achieving my CPSA-A Certificaiton
 
 <a href="https://www.github.com/DonMarc00" target="_blank" rel="noreferrer"><img
 src="https://img.shields.io/github/followers/DonMarc00?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
